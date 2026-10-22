@@ -16,6 +16,7 @@
   }
   size();
   addEventListener("resize", size);
+  var tk=$("track");if(tk){tk.innerHTML+=tk.innerHTML;}
   function burst(px, py, n) {
     for (var i = 0; i < n; i++) {
       var a = Math.random() * 6.283,
