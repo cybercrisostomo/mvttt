@@ -5,9 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>mvtt | student developer</title>
 <meta name="description" content="mvtt is a front-end and full-stack developer based in Dagupan City, Philippines.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" href="reze.png">
 </head>
@@ -25,13 +22,12 @@
     <a href="#about"><small>04</small>// about</a>
     <a href="#contact"><small>05</small>// contact</a>
   </nav>
-  <button class="theme" id="theme" type="button" aria-label="Toggle light or dark theme">light</button>
   <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 
 <main>
   <div class="hero" id="home">
-    <video class="vid" data-src="background-optimized.mp4" autoplay muted loop playsinline aria-hidden="true" onerror="this.remove()"></video>
+    <video class="vid" data-src="background-optimized.mp4" data-mobile-src="background-mobile.mp4" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" onerror="this.remove()"></video>
     <div class="tint" aria-hidden="true"></div>
     <div class="sparks" id="sparks" aria-hidden="true"></div>
     <div class="rain" id="rain" aria-hidden="true"></div>
@@ -91,29 +87,28 @@ const reze = { pin: "pulled" };
     </div>
     <div class="filters" id="filters">
       <span>Filter by</span>
-      <button class="on" data-f="all" aria-pressed="true">All<sup>03</sup></button>/
-      <button data-f="personal" aria-pressed="false">Personal projects<sup>01</sup></button>/
-      <button data-f="product" aria-pressed="false">Products<sup>02</sup></button>/
-      <button data-f="website" aria-pressed="false">Websites<sup>01</sup></button>
+      <button class="on" data-f="all" aria-pressed="true">All<sup>05</sup></button>/
+      <button data-f="website" aria-pressed="false">Websites<sup>02</sup></button>/
+      <button data-f="product" aria-pressed="false">Products<sup>03</sup></button>
     </div>
     <div class="grid" id="grid">
-        <a class="card" data-c="personal website" href="https://mvtt.is-a.dev"><div class="thumb">mvtt<i>.</i></div><div class="t"><b>mvtt.is-a.dev</b><span>Personal website</span></div></a>
+        <a class="card" data-c="website" href="https://mvtt.is-a.dev"><div class="thumb" aria-hidden="true"><span class="thumb-label">mvtt<span class="thumb-dot">.</span></span></div><div class="t"><b>mvtt.is-a.dev</b><span>Personal website / portfolio</span></div></a>
      <a class="card" data-c="product" href="https://nico.runs-on.dev">
-      <div class="thumb">N<i>.</i></div>
+      <div class="thumb" aria-hidden="true"><span class="thumb-orbit">n</span></div>
   <div class="t"><b>Nico AI</b><span>AI Assistant</span></div>
 </a>
- <a class="card" data-c="product" href="https://mcrisostomoict.github.io/pixelatpanahon">
-  <div class="thumb">C<i>.</i></div>
+ <a class="card" data-c="website" href="https://mcrisostomoict.github.io/pixelatpanahon">
+  <div class="thumb" aria-hidden="true"><span class="thumb-pixel">PIXEL<br>AT<br>PANAHON</span></div>
   <div class="t"><b>ICT Project</b><span>Old ICT Project.</span></div>
 </a>
-      <a class="card" data-c="product" href="#">
-  <div class="thumb">Chud<i>.</i></div>
+      <article class="card" data-c="product">
+  <div class="thumb" aria-hidden="true"><span class="thumb-bot">◉</span></div>
   <div class="t"><b>Chud Bot</b><span>Discord moderation bot (Python)</span></div>
-</a>
-      <a class="card" data-c="personal" href="#">
-  <div class="thumb">H<i>.</i></div>
-  <div class="t"><b>Hitodama</b><span>Always-on-top floating island UI assistant for Windows.</span></div>
-</a>
+</article>
+      <article class="card" data-c="product">
+  <div class="thumb"><img src="soul-pc.svg" alt=""></div>
+  <div class="t"><b>Soul PC</b><span>Always-on-top floating island UI assistant for Windows.</span></div>
+</article>
       <div class="ghost" id="ghost">More projects to come.</div>
     </div>
   </div></section>
