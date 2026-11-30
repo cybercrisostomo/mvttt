@@ -2,37 +2,27 @@
 
 Personal portfolio of **mvtt**, a front-end & full-stack developer based in Dagupan City, Philippines.
 
-Built with plain HTML/CSS/JavaScript — no frameworks, no build step. Just open `index.html`.
+Built with plain HTML, CSS, and JavaScript, with no build step. Open `index.html` or serve the project root as a static site.
 
 ## Features
-- Dark mode (system + manual toggle, persisted in `localStorage`)
-- Canvas fireworks on click / "Pull the pin"
-- Scroll spy, back-to-top, reading progress bar
-- Work project filter with live counts
-- Music toggle (optimized audio)
-- Reveal-on-scroll animations, respects `prefers-reduced-motion`
-- Manila (PHT) live clock in the hero
 
-## Folder structure
-```
-index.html    # markup
-style.css     # styles (custom properties, dark mode, animations)
-script.js     # vanilla JS interactions
-reze.png      # favicon
-hh.png        # asset
-background-optimized.mp4   # hero background (optimized)
-music-optimized.mp3        # background track (optimized)
-```
+- Dark-only presentation; there is no light-mode toggle or system theme switch.
+- Hero video with picture-in-picture and remote playback disabled.
+- Adaptive low-power mode keeps the same sections and controls while switching to the smaller video on phones/low-spec devices and skipping canvas, cursor tracking, rain/spark layers, and scroll reveals. Reduced-motion, data-saver, and 2G settings skip video playback.
+- No remote font downloads; the page uses installed system fonts.
+- The hero video has a 960×400 desktop encode (about 3.4 MB) and a 640×266 mobile/low-spec encode (about 1.5 MB). It starts muted and inline automatically except when reduced motion, data saver, or 2G is enabled. The 3 MB music file stays unloaded until the Play music control is used.
+- Pull-the-pin burst, reading progress, section navigation, and back-to-top.
+- Project filtering for all 5 projects: 2 websites and 3 products.
+- Optional music, started only by a visitor action.
+- Reveal-on-scroll support with `prefers-reduced-motion` handling.
+- Manila (PHT) live clock in the hero.
 
-## Deploy
-This is a static site — deploy anywhere that hosts static files:
-- GitHub Pages
-- Netlify Drop
-- Vercel
-- Render static
+## Contact setup
 
-## Notes
-- Unoptimized originals (`background.mp4`, `music.mp3`) were removed; the HTML references the `-optimized` versions only.
-- In `script.js`, replace `you@domain.com` (the `TO` variable) with your real email so the contact form's mailto works.
+In `script.js`, replace `you@domain.com` with the contact address you intend to publish so the form can open a prepared email.
+
+## Optional design studies
+
+The four standalone experiments remain under `versions/`. The root `index.html` opens the original portfolio.
 
 — mvtt · 2026
