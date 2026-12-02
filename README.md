@@ -1,6 +1,7 @@
 # mvtt | student developer
 
-Personal portfolio of **mvtt**, a front-end & full-stack developer based in Dagupan City, Philippines.
+Personal portfolio of **mvtt** (Matt Andrei N
+ Crisostomo), a front-end & full-stack developer based in Dagupan City, Philippines.
 
 Built with plain HTML, CSS, and JavaScript, with no build step. Open `index.html` or serve the project root as a static site.
 
